@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
+## 1.3.3 - 2026-12-02
+### Fixed
+- Language exclusions were not saved for drafts. [Issue #67](https://github.com/convergine/craft-content-buddy/issues/67)
+
 ## 1.3.2 - 2026-10-22
 ### Fixed
 - Entries that don't exist on the primary site were not translated. [PR #65](https://github.com/convergine/craft-content-buddy/pull/65)
